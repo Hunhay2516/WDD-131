@@ -6,13 +6,14 @@ div {
     padding: 0%;
     padding-bottom: 15px;
     border: 1px solid black;
-    width: 52%;
+    width: 50%;
     margin: 0 auto;
+    /* margin-top: 30px; */
 }
 
 h1 {
     font-size: 32px;
-    margin-top: 45px;
+    margin-top: 65px;
     margin-bottom: 2%;
     font-family: serif;
 }
@@ -62,5 +63,5 @@ img {
     margin-left: auto;
     margin-right: auto;
     width: 18%;
-    margin-top: 53px;
+    margin-top: 30px;
 }
