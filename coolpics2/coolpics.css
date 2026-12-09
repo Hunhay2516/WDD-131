@@ -1,0 +1,165 @@
+body {
+    background-color: #cccccc;
+    margin: 0;
+}
+
+header {
+    background-color: #2A81E2;
+    margin: auto 0;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+}
+
+h1 {
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 35px;
+}
+
+nav {
+    display: none;
+}
+
+nav.open {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav a {
+    padding: 10px;
+    font-size: 18px;
+    color: white;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+figure img {
+    display: block;
+    margin: 10px auto;
+    object-fit: cover;
+    height: 280px;
+    width: 280px;
+    border: 5px solid white;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.8);
+}
+
+dialog img {
+    width: 90%;
+    display: block;
+    margin: 20vh auto;
+}
+
+dialog {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,.75);
+}
+
+.close-viewer {
+    position: absolute;
+    top: 19%;
+    right: 3%;
+    padding: 5px 10px;
+    font-size: 1.1em;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #2A81E2;
+    color: white;
+    margin: auto;
+}
+
+.menu {
+    text-align: center;
+    padding-bottom: 10px;
+    cursor: pointer;
+    border: none;
+}
+
+.menu-btn {
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
+
+
+@media (min-width: 700px) {
+    .gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin: 0 auto;
+    }
+
+    figure img {
+        height: 230px;
+        width: 230px
+    }
+    
+    dialog img {
+        width: 70%;
+        margin: 18vh auto;
+    }
+    
+    .close-viewer {
+        top: 17%;
+        right: 13%
+    }
+}
+
+@media (min-width: 900px) {
+    
+    h1 {
+        padding: 5px;
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+    
+    nav {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        margin: 0 auto;
+        max-width: 10px;
+    }
+
+    figure img {
+        height: 200px;
+        width: 210px;
+    }   
+    
+    dialog img {
+/*         width: 60%; */
+        max-width: 50%;
+        margin: 5% auto;
+    }
+    
+    
+    .close-viewer {
+        top: 8%;
+        right: 24%
+    }
+
+    .menu {
+        display: none;
+    }
+}

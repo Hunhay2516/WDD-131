@@ -21,10 +21,16 @@ section {
   background-color: white;
   margin: 1em;
   border: 1px solid #ccc;
+}
 nav {
     display: none;
 }
+
+nav.open {
+    display: flex;
+    flex-direction: column;
 }
+
 nav a {
     padding: 20px;
     color: black;
@@ -53,7 +59,7 @@ footer {
     nav a {
         display: inline;
     }
-    nav {
+    nav, nav.open {
         display: flex;
         justify-content: right;
     }

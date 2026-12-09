@@ -1,13 +1,13 @@
 // grab the menu button html button and save to a variable
 let menuButton = document.querySelector('.menu-btn');
+let navLinks = document.querySelector('nav');
 
 // add event listener to menuButton
 // anonymous or nameless function
-menuButton.addEventListener("click", function (e) {
+
+menuButton.addEventListener("click", function () {
     // grab a reference to the nav
-    let navLinks = document.querySelector('nav');
     // toggle menu styles when clicked
-    if (navLinks.style.display === '') {
-        navLinks.style.display = 'flex';
-    }
+    navLinks.classList.toggle('open');
+    menuButton.classList.toggle('open');
 });
