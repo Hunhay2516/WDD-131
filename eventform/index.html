@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css">
+    <script src="form.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Event Ticket</h1>
+
+        <label for="first-name">First Name</label>
+        <input type="text" id="first-name" name="first-name">
+
+        <label for="last-name">Last Name</label>
+        <input type="text" id="last-name" name="last-name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="type">Type</label>
+        <select id="type" name="type">
+            <option value="default">Choose One</option>
+            <option value="student">Student</option>
+            <option value="guest">Guest</option>
+        </select>
+
+        <label for="event-date">Event Date</label>
+        <select id="event-date" name="event-date">
+            <option value="default">Choose One</option>
+            <option value="2024-06-01">June 1, 2024</option>
+            <option value="2024-06-15">June 15, 2024</option>
+            <option value="2024-07-01">July 1, 2024</option>
+        </select>
+
+        <div class="student">
+            <label for="I#">Student I#</label>
+            <input type="text" id="I#" name="I#">
+        </div>
+
+        <div class="guest">
+            <label for="access-code">Access Code</label>
+            <input type="text" id="access-code" name="access-code">
+        </div>
+        
+        <button>Create Ticket</button>
+    </main>
+</body>
+</html>
