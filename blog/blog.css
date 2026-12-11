@@ -24,6 +24,10 @@ main {
     margin-top: 40px;
 }
 
+article.book-review {
+    margin-bottom: 40px;
+}
+
 .basic {
     text-align: right;
     margin-right: 30px;
@@ -50,14 +54,14 @@ img {
 
 .description {
     text-align: left;
-    margin: 10px 35px 40px;
+    margin: 10px 35px 0px;
     font-size: 20px;
     max-width: 80%;
 }
 
 footer {
     text-align: center;
-    margin-top: 20px;
+/*     margin-top: 20px; */
     font-size: 20px;
     border-top: 3px solid #f0cea8;
 }
@@ -67,13 +71,16 @@ footer {
     h1 {
         font-size: 40px;
     }
-    
+
     main {
+        border: none;
+    }
+
+    article.book-review {
         display: grid;
         grid-template-columns: 1fr 2fr .5fr;
-        margin: 0 30px;
+        margin: 0 30px 40px;
         padding: 0;
-        border: none;
     }
 
     h2 {
@@ -93,9 +100,5 @@ footer {
     
     .description {
         max-width: none;
-    }
-    
-    footer {
-        margin-top: 20px; 
     }
 }
