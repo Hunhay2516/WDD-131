@@ -1,0 +1,59 @@
+
+body {
+    background-color: #bcceda;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+main.wrapper {
+    background-color: white;
+    margin: 20px 100px;
+    padding: 20px 50px;
+    border-radius: 12px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.element {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;  
+}
+
+.max {
+    grid-column: 1 / 3;
+}
+
+input,
+select,
+button {
+    padding: 0.6rem;
+    font: inherit;
+}
+
+button {
+    border: 2px solid;
+    background-color: #bcceda;
+    transition: background 0.5s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #d2e6f4;
+}
+
+#accessCode[hidden],
+#studentId[hidden] {
+    display: none;
+}
+
+#output {
+  margin-top: 1rem;
+  font-weight: bold;
+}
