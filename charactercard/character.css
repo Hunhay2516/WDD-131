@@ -1,0 +1,46 @@
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 5% 480px;
+    border-radius: 15px;
+    background-color: #252525;
+    color: white;
+}
+
+.imageContainer {
+    display: flex;
+    justify-content: center;
+}
+
+img {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.name {
+    background-color: #5e747c;
+    margin-top: -60px;
+    overflow: hidden;
+}
+
+h1 {
+    margin: 14px auto;
+    padding-left: 35px;
+    font-size: 25px;
+}
+
+p {
+    margin: 0;
+    padding: 3px 35px
+}
+
+.info {
+    padding-top: 10px;
+}
+
+.input {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 100px 20px;
+}
