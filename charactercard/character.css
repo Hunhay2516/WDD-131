@@ -1,11 +1,16 @@
+body {
+    background-color: #e0efeb;
+}
+
 
 main {
     display: grid;
     grid-template-columns: 1fr;
-    margin: 5% 480px;
+    margin: 5% 430px;
     border-radius: 15px;
     background-color: #252525;
     color: white;
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.8);;
 }
 
 .imageContainer {
@@ -15,6 +20,7 @@ main {
 
 img {
     border-radius: 15px;
+    height: 400px;
     overflow: hidden;
 }
 
@@ -27,12 +33,25 @@ img {
 h1 {
     margin: 14px auto;
     padding-left: 35px;
-    font-size: 25px;
+    font-size: 30px;
 }
 
 p {
     margin: 0;
-    padding: 3px 35px
+    padding: 3px 35px;
+    font-size: 18px
+}
+
+button {
+    background-color: #5F737C;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    transition: background 0.5s ease;
+}
+
+button:hover {
+    background-color: #596360;
 }
 
 .info {
@@ -42,5 +61,9 @@ p {
 .input {
     display: flex;
     justify-content: space-between;
-    padding: 10px 100px 20px;
+    padding: 15px 120px 0px;
+}
+
+button.changeChar {
+    margin: 15px 120px;
 }

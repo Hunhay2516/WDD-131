@@ -11,23 +11,25 @@
     <main>
 
         <div class="imageContainer">
-            <img src="images/Classic Sans.png" alt="Character Image">
+            <img id="charImage" src="images/Classic Sans.png" alt="Character Image">
         </div>
 
         <div class="name">
-            <h1>Character Name</h1>
+            <h1 id="charName">Character Name</h1>
         </div>
 
         <div class="info">
-            <p>Class</p>
-            <p>Level</p>
-            <p>Health</p>
+            <p id="charClass"></p>
+            <p id="charLevel"></p>
+            <p id="charHealth"></p>
         </div>
 
         <div class="input">
-            <button>Attacked</button>
-            <button>Level Up</button>
+            <button id="attacked">Attacked</button>
+            <button id="levelUp">Level Up</button>
         </div>
+
+        <button class="changeChar" id="changeChar">Change Character</button>
     </main>
 </body>
 </html>
