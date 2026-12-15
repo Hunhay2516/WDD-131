@@ -182,3 +182,17 @@ hr {
     max-width: 100%;
 }
 
+#startworld[hidden],
+#worldAlt[hidden],
+#worldEnd[hidden],
+#worldBook[hidden] {
+    display: none;
+}
+
+.worldId[hidden] {
+    display: none;
+}
+
+/* @media screen (min-width: 556px) {
+    
+} */
