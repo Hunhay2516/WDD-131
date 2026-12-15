@@ -106,25 +106,34 @@ h3 {
     padding: 10px;
 }
 
-#gridContainer {
+.treasureContainer {
     display: grid;
-    align-items: left;
+    /* align-items: left; */
     margin: 15px;
     border: 1px solid white;
     border-radius: 10px 10px 0 0;
+    grid-template-columns: .5fr 1fr 1fr;
     overflow: hidden;
 }
 
-.treasures {
-    grid-template-columns: .5fr 1fr 1fr;
-}
-
-.trinities {
+.trinityContainer {
+    display: grid;
+    /* align-items: left; */
+    margin: 15px;
+    border: 1px solid white;
+    border-radius: 10px 10px 0 0;
     grid-template-columns: 0.3fr 0.5fr 1fr 1fr;
+    overflow: hidden;
 }
 
-.puppies {
+.puppyContainer {
+    display: grid;
+    /* align-items: left; */
+    margin: 15px;
+    border: 1px solid white;
+    border-radius: 10px 10px 0 0;
     grid-template-columns: 0.5fr 0.5fr 1fr 1fr;
+    overflow: hidden;
 }
 
 #gridTitle1 {
@@ -149,11 +158,6 @@ h3 {
     border: 1px solid white;
     font-size: 11px;
     padding: 0;
-}
-
-#gridElement img {
-    margin: 0 auto;
-    display: block;
 }
 
 #gridItem {
@@ -182,17 +186,18 @@ hr {
     max-width: 100%;
 }
 
-#startworld[hidden],
-#worldAlt[hidden],
-#worldEnd[hidden],
-#worldBook[hidden] {
-    display: none;
+/* .trinity {
+
+} */
+
+#detailList {
+    display: contents;
 }
 
-.worldId[hidden] {
-    display: none;
+[hidden] {
+    display: none !important;
 }
 
 /* @media screen (min-width: 556px) {
-    
+    grid-template-columns: .5fr 1fr 141px;
 } */
