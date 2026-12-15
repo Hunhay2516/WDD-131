@@ -1,9 +1,184 @@
+.world1 {
+    background-color: #30a0dc;
+}
+.world2 {
+    background-color: #e04c3d;
+}
+.world3 {
+    background-color: #ed46de;
+}
+.world4 {
+    background-color: #f5d27e;
+}
+.world5 {
+    background-color: #54ab53;
+}
+.world6 {
+    background-color: #f5df2f;
+}
+.world7 {
+    background-color: #6a2ff5;
+}
+.world8 {
+    background-color: #4cdafa;
+}
+.world9 {
+    background-color: #f59c2f;
+}
+.world10 {
+    background-color: #432ff5;
+}
+.world11 {
+    background-color: #6318a9;
+}
+.world12 {
+    background-color: #a943dc;
+}
+.world13 {
+    background-color: #12a666;
+}
 
-h1 {
-    
+
+.color1 {
+    background-color: #53a5d1;
+}
+.color2 {
+    background-color: #e66c5f;
+}
+.color3 {
+    background-color: #eb6ae0;
+}
+.color4 {
+    background-color: #f7d891;
+}
+.color5 {
+    background-color: #71b570;
+}
+.color6 {
+    background-color: #f8e873;
+}
+.color7 {
+    background-color: #9b73f7;
+}
+.color8 {
+    background-color: #8fe8fc;
+}
+.color9 {
+    background-color: #feba67;
+}
+.color10 {
+    background-color: #796aff;
+}
+.color11 {
+    background-color: #8257ab;
+}
+.color12 {
+    background-color: #b773d9;
+}
+.color13 {
+    background-color: #12a666;
+}
+
+
+
+h1, h2, #explanation {
+    text-align: center;
 }
 
 select {
     display: block;
-    justify-content: center;
+    margin: 0 auto;
 }
+
+.container {
+    border: 1px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+    color: white;
+    background-color: gray;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin: 20px auto;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+#gridContainer {
+    display: grid;
+    align-items: left;
+    margin: 15px;
+    border: 1px solid white;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+}
+
+.treasures {
+    grid-template-columns: .5fr 1fr 1fr;
+}
+
+.trinities {
+    grid-template-columns: 0.3fr 0.5fr 1fr 1fr;
+}
+
+.puppies {
+    grid-template-columns: 0.5fr 0.5fr 1fr 1fr;
+}
+
+#gridTitle1 {
+    border: 1px solid white;
+    font-size: 11px;
+    padding-left: 5%;
+}
+
+#gridTitle0,
+#gridTitle2,
+#gridTitle3 {
+    border: 1px solid white;
+    font-size: 11px;
+    padding-left: 7%;
+}
+
+#gridTitle p {
+    margin: 4% auto;
+}
+
+#gridElement {
+    border: 1px solid white;
+    font-size: 11px;
+    padding: 0;
+}
+
+#gridElement img {
+    margin: 0 auto;
+    display: block;
+}
+
+#gridItem {
+    display: flex;
+    align-items: center;
+    border: 1px solid white;
+    font-size: 11px;
+    padding: 5%;
+}
+
+.info {
+    text-align: left;
+    margin: 2% 6%;
+}
+
+hr {
+    width: 89%;
+    color: white;
+}
+
+.screenshot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
