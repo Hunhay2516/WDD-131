@@ -49,8 +49,11 @@ selection.value = "default";
 selection.addEventListener("change", function() {
     if (selection.value === 'treasure') {
         document.querySelector('#collectionType').textContent = treasureSet.title;
+        document.querySelector("#collectionType").hidden = false;
         document.querySelector('#explanation').textContent = treasureSet.explanation;
+        document.querySelector("#explanation").hidden = false;
         document.querySelector('#important').textContent = treasureSet.importantInfo;
+        document.querySelector("#important").hidden = false;
         startWorld.hidden = false;
         world.forEach(div => div.hidden = false);
         worldAlt.hidden = false;
@@ -75,8 +78,11 @@ selection.addEventListener("change", function() {
     }
     else if (selection.value === 'trinities') {
         document.querySelector('#collectionType').textContent = trinitySet.title;
+        document.querySelector("#collectionType").hidden = false;
         document.querySelector('#explanation').textContent = trinitySet.explanation;
+        document.querySelector("#explanation").hidden = false;
         document.querySelector('#important').textContent = trinitySet.importantInfo;
+        document.querySelector("#important").hidden = false;
         startWorld.hidden = true;
         world.forEach(div => div.hidden = false);
         worldAlt.hidden = false;
@@ -90,8 +96,11 @@ selection.addEventListener("change", function() {
     }
     else if (selection.value === 'puppies') {
         document.querySelector('#collectionType').textContent = puppySet.title;
+        document.querySelector("#collectionType").hidden = false;
         document.querySelector('#explanation').textContent = puppySet.explanation;
+        document.querySelector("#explanation").hidden = false;
         document.querySelector('#important').textContent = puppySet.importantInfo;
+        document.querySelector("#important").hidden = false;
         startWorld.hidden = true;
         world.forEach(div => div.hidden = false);
         worldAlt.hidden = true;
@@ -104,7 +113,7 @@ selection.addEventListener("change", function() {
         renderPuppy('traverseTown', 'puppyContainer', puppiesTT)
     }
     else {
-        document.querySelector('#collectionType').textContent = "";
+        document.querySelector('#collectionType').textContent = ""; 
         document.querySelector('#explanation').textContent = "";
         document.querySelector('#important').textContent = "";
         startWorld.hidden = true;
