@@ -3,20 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Main Page</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <title>Recipes</title>
+    <link rel="stylesheet" href="recipes.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic SC">
+    <!-- Open Graph (Facebook, LinkedIn, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Your Title">
+    <meta property="og:description" content="Your Description">
+    <meta property="og:url" content="Your URL">
+    <meta property="og:image" content="social-preview-image.png">
 
+    <!-- X Card -->
+    <meta name="twitter:card" content="Social Preview Image">
+    <meta name="twitter:title" content="Your Title">
+    <meta name="twitter:description" content="Your Description">
+    <meta name="twitter:image" content="social-preview-image.png">
+
+    <!-- One favicon (ICO works everywhere) -->
+    <link rel="icon" href="/favicon.ico">
+
+    <!-- One Apple Touch Icon (iOS home screen) -->
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+                
+</head>
 <body>
-    <h1>Hello World!</h1>
-    <p>This is a paragraph tag</p>
-    <!-- this is a comment -->
-    <a href="https://hunhay2516.github.io/WDD-131/blog2">Blog</a>
-    <a href="https://hunhay2516.github.io/WDD-131/charactercard">Character Card</a>
-    <a href="https://hunhay2516.github.io/WDD-131/coolpics2">Cool Pics</a>
-    <a href="https://hunhay2516.github.io/WDD-131/eventform">Event Form</a>
-    <a href="https://hunhay2516.github.io/WDD-131/FinalProject">Final Project</a>
-    <a href="https://hunhay2516.github.io/WDD-131/mission2">Mission</a>
-    <a href="https://hunhay2516.github.io/WDD-131/recipies">Recipies</a>
+    <header>
+        <div class="title">
+            <img class="recipeBook" src="images\recipe-book.png" alt="Recipe Image">
+            <h1>RECIPEBOOK</h1>
+        </div>
+
+        <div class="searchbar">
+            <input type="text" placeholder="Find a recipe">
+            <img src="images/search.svg" alt="Search Icon">
+        </div>
+    </header>
+
+    <main>
+        <div class="recipe">
+            <img src="images/apple-crisp.jpg" alt="Apple Crisp">
+            <div class="info">
+                <p id="tag">Desert tag</p>
+                <h2>Apple Crisp</h2>
+                <div class="stars">
+                    <span
+                    class="rating"
+                    role="img"
+                    aria-label="Rating: 4 out of 5 stars"
+                    >
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star-empty">☆</span>
+                    </span>
+                </div>
+                <div class="description">
+                    <p>
+                        This apple crisp recipe is simple yet delichious fall dessert that's great served warm with vanilla ice cream.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="social">
+            <a href="#instagram"><img class="links" src="images/instagram_icon.svg" alt="Instagram Link"></a>
+            <a href="#youtube"><img class="links" src="images/youtube_icon.svg" alt="Youtube Link"></a>
+            <a href="#pinterest"><img class="links" src="images/pinterest_icon.svg" alt="Pinterest Link"></a>
+        </div>
+        <a href="https://www.flaticon.com/free-icons/recipe" title="recipe icons">Recipe icons created by Freepik - Flaticon</a>                   
+    </footer>
 </body>
 </html>
