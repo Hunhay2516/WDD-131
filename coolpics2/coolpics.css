@@ -138,22 +138,19 @@ footer {
     
     .gallery {
         display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: 15fr 15fr 15fr;
         margin: 0 auto;
-        max-width: 10px;
+        max-width: 880px;
     }
 
     figure img {
         height: 200px;
-        width: 210px;
+        width: 200px;
     }   
     
     dialog img {
-/*         width: 60%; */
-        max-width: 50%;
-        margin: 5% auto;
+        margin: 0 10px;
     }
-    
     
     .close-viewer {
         top: 8%;
