@@ -354,7 +354,9 @@ function filterRecipes(query) {
         return nameMatch || descriptionMatch || tagMatch;
     });
 
-    return results;
+    return results.sort((a, b) => {
+		return a.name.localeCompare(b.name);
+	});
 }
 
 function renderRecipes(recipeList) {
